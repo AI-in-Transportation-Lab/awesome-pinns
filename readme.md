@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-November 29, 2026 at 05:34:06 AM UTC
+November 30, 2026 at 06:06:24 AM UTC
 
 
 ## Theorem
 
-## Papers (1229)
+## Papers (1234)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1263,6 +1263,11 @@ November 29, 2026 at 05:34:06 AM UTC
 - [Physics-Informed Learning for Multiplayer Differential Games](https://arxiv.org/abs/2611.33644)
 - [FokasNets: Completing missing boundary data in Physics-Informed Neural Networks and Operators via the Global Relation](https://arxiv.org/abs/2611.33549)
 - [Data-free continuous-time physics-informed neural networks for vortex shedding: a consistent pressure across time windows](https://arxiv.org/abs/2611.33489)
+- [A time-segmented non-intrusive reduced-order modeling for fluid-structure interactions using greedy algorithms](https://arxiv.org/abs/2611.36941)
+- [Multi-scale Dynamic Wake Modeling and Prediction of Floating Offshore Wind Turbine Wakes via Physics-Informed Neural Networks and Fourier Neural Operators](https://arxiv.org/abs/2604.23937)
+- [Disentangling Kinematic, Magnetic, and Solar Wind Contributions to CME Arrival Time Prediction Using a Large MHD Simulation Grid](https://arxiv.org/abs/2611.36675)
+- [Physics-Informed Stochastic Configuration Machine: A Backpropagation-Free Neural Network with Fast Training involving Nonlinear Differential Equations](https://arxiv.org/abs/2608.26549)
+- [How to train quantum models with a single shot per state](https://arxiv.org/abs/2611.35093)
 
 
 ## Library
