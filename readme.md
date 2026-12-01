@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-November 30, 2026 at 06:06:24 AM UTC
+December 1, 2026 at 02:12:31 PM UTC
 
 
 ## Theorem
 
-## Papers (1234)
+## Papers (1238)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1268,6 +1268,10 @@ November 30, 2026 at 06:06:24 AM UTC
 - [Disentangling Kinematic, Magnetic, and Solar Wind Contributions to CME Arrival Time Prediction Using a Large MHD Simulation Grid](https://arxiv.org/abs/2611.36675)
 - [Physics-Informed Stochastic Configuration Machine: A Backpropagation-Free Neural Network with Fast Training involving Nonlinear Differential Equations](https://arxiv.org/abs/2608.26549)
 - [How to train quantum models with a single shot per state](https://arxiv.org/abs/2611.35093)
+- [Validation of Physics-Informed Neural Networks in a One-Dimensional Magnetohydrodynamic Inverse Problem](https://arxiv.org/abs/2611.41340)
+- [A rigid-body motion reduction technique to improve the convergence of the physics-informed neural networks in solid mechanics](https://arxiv.org/abs/2611.40600)
+- [Boundary condition enforcement with PINNs: a survey, critical comparison, and verification on 3D geometries](https://arxiv.org/abs/2512.14941)
+- [Closing the Pareto-Response Loop: Preference-Aware Optimistic Selection for Multi-Objective Bilevel Learning](https://arxiv.org/abs/2611.39769)
 
 
 ## Library
