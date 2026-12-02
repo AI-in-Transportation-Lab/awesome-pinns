@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 1, 2026 at 02:12:31 PM UTC
+December 2, 2026 at 08:01:23 PM UTC
 
 
 ## Theorem
 
-## Papers (1238)
+## Papers (1242)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1272,6 +1272,10 @@ December 1, 2026 at 02:12:31 PM UTC
 - [A rigid-body motion reduction technique to improve the convergence of the physics-informed neural networks in solid mechanics](https://arxiv.org/abs/2611.40600)
 - [Boundary condition enforcement with PINNs: a survey, critical comparison, and verification on 3D geometries](https://arxiv.org/abs/2512.14941)
 - [Closing the Pareto-Response Loop: Preference-Aware Optimistic Selection for Multi-Objective Bilevel Learning](https://arxiv.org/abs/2611.39769)
+- [Ultra-weak separable physics-informed neural networks](https://arxiv.org/abs/2612.02184)
+- [A Learnable Interpolant Flow Sampling Method for Physics-Informed Neural Networks](https://arxiv.org/abs/2612.00900)
+- [Bridging the generator gap: weight-space repair of neural networks for jet tagging with Fisher steering](https://arxiv.org/abs/2612.00181)
+- [Fewer Parameters, Longer Runtimes: The Wall-Clock Cost of Hybrid Quantum Physics-Informed Neural Networks](https://arxiv.org/abs/2611.34755)
 
 
 ## Library
