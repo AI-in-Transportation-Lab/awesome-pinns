@@ -1,4 +1,4 @@
-# Awesome Physiscs-Informed Machine Learning (Neuural Networks)
+# Awesome Physics-Informed Machine Learning (Neural Networks)
 
 ![Awesome](https://awesome.re/badge.svg)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
