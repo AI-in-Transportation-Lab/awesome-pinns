@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 2, 2026 at 08:01:23 PM UTC
+December 3, 2026 at 11:42:56 PM UTC
 
 
 ## Theorem
 
-## Papers (1242)
+## Papers (1245)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1276,6 +1276,9 @@ December 2, 2026 at 08:01:23 PM UTC
 - [A Learnable Interpolant Flow Sampling Method for Physics-Informed Neural Networks](https://arxiv.org/abs/2612.00900)
 - [Bridging the generator gap: weight-space repair of neural networks for jet tagging with Fisher steering](https://arxiv.org/abs/2612.00181)
 - [Fewer Parameters, Longer Runtimes: The Wall-Clock Cost of Hybrid Quantum Physics-Informed Neural Networks](https://arxiv.org/abs/2611.34755)
+- [Infinite Fourier Features: A Harmonic Generalization of Fourier Feature Networks](https://arxiv.org/abs/2612.04189)
+- [Evaluating Physics-Informed Graph Neural Networks for Robust Power Flow Prediction](https://arxiv.org/abs/2509.25158)
+- [Physics-Guided Moment Estimation Adaptive Weighting Learning for Heterogeneous Field Reconstruction](https://arxiv.org/abs/2612.03349)
 
 
 ## Library
