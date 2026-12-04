@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 3, 2026 at 11:42:56 PM UTC
+December 4, 2026 at 12:55:25 PM UTC
 
 
 ## Theorem
 
-## Papers (1245)
+## Papers (1247)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1279,6 +1279,8 @@ December 3, 2026 at 11:42:56 PM UTC
 - [Infinite Fourier Features: A Harmonic Generalization of Fourier Feature Networks](https://arxiv.org/abs/2612.04189)
 - [Evaluating Physics-Informed Graph Neural Networks for Robust Power Flow Prediction](https://arxiv.org/abs/2509.25158)
 - [Physics-Guided Moment Estimation Adaptive Weighting Learning for Heterogeneous Field Reconstruction](https://arxiv.org/abs/2612.03349)
+- [Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks](https://arxiv.org/abs/2612.05493)
+- [Symmetry-Constrained Machine Learning for Identifying Short-Range Correlations from Three-Dimensional Difference Pair Distribution Functions (3D-ΔΔPDFs)](https://arxiv.org/abs/2612.04650)
 
 
 ## Library
