@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 7, 2026 at 06:09:24 AM UTC
+December 8, 2026 at 09:47:17 AM UTC
 
 
 ## Theorem
 
-## Papers (1250)
+## Papers (1252)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1284,6 +1284,8 @@ December 7, 2026 at 06:09:24 AM UTC
 - [Predicting when hybrid quantum models fail on hardware: a case study on quantum PDE solvers](https://arxiv.org/abs/2612.07547)
 - [Reconstructing GRACE Terrestrial Water Storage with Spatio-Temporal Graph Neural Networks: An Application to South America](https://arxiv.org/abs/2606.23833)
 - [Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime](https://arxiv.org/abs/2612.06590)
+- [Adaptive Collocation for Neural PDE Solvers via Learnable Interpolant Flows](https://arxiv.org/abs/2612.00900)
+- [Physics-Informed Neural Networks for Field-Scale Groundwater Flow in Heterogeneous Aquifers: Multi-Scale Fourier Features and a Head-Stream Function Formulation](https://arxiv.org/abs/2612.08706)
 
 
 ## Library
