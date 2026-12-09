@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 8, 2026 at 09:47:17 AM UTC
+December 9, 2026 at 09:36:01 AM UTC
 
 
 ## Theorem
 
-## Papers (1252)
+## Papers (1253)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1286,6 +1286,7 @@ December 8, 2026 at 09:47:17 AM UTC
 - [Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime](https://arxiv.org/abs/2612.06590)
 - [Adaptive Collocation for Neural PDE Solvers via Learnable Interpolant Flows](https://arxiv.org/abs/2612.00900)
 - [Physics-Informed Neural Networks for Field-Scale Groundwater Flow in Heterogeneous Aquifers: Multi-Scale Fourier Features and a Head-Stream Function Formulation](https://arxiv.org/abs/2612.08706)
+- [RaPID: A Zero-Shot Radiation Pattern Surrogate Model Using Artificial Intelligence for Phased Array Antenna Design](https://arxiv.org/abs/2612.12307)
 
 
 ## Library
