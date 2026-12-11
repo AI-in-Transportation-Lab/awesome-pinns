@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 10, 2026 at 12:56:29 PM UTC
+December 11, 2026 at 01:38:20 PM UTC
 
 
 ## Theorem
 
-## Papers (1255)
+## Papers (1257)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1289,6 +1289,8 @@ December 10, 2026 at 12:56:29 PM UTC
 - [RaPID: A Zero-Shot Radiation Pattern Surrogate Model Using Artificial Intelligence for Phased Array Antenna Design](https://arxiv.org/abs/2612.12307)
 - [ssbroyden-optimistix: A package for the self-scaled Broyden family of quasi-Newton methods in JAX, for scientific machine learning](https://arxiv.org/abs/2603.10599)
 - [Bridging Representation and Optimization in Physics-Informed Neural Networks via Spectrum-Aware Feasible Manifold Learning](https://arxiv.org/abs/2612.14753)
+- [Gen-PINNs: Synergistic Generative Adversarial Physics Informed Neural Networks for non-linear PDEs](https://arxiv.org/abs/2610.10897)
+- [Development of a Physics-Informed Neural Framework, MEOWN, for Rapid Prediction of Muon Stopping Sites in Crystalline Materials, for understanding Quantum Magnet employing Muon Spectroscopy](https://arxiv.org/abs/2609.17063)
 
 
 ## Library
