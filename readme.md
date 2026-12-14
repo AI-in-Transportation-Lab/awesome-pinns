@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 13, 2026 at 11:39:28 AM UTC
+December 14, 2026 at 12:23:47 PM UTC
 
 
 ## Theorem
 
-## Papers (1257)
+## Papers (1260)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1291,6 +1291,9 @@ December 13, 2026 at 11:39:28 AM UTC
 - [Bridging Representation and Optimization in Physics-Informed Neural Networks via Spectrum-Aware Feasible Manifold Learning](https://arxiv.org/abs/2612.14753)
 - [Gen-PINNs: Synergistic Generative Adversarial Physics Informed Neural Networks for non-linear PDEs](https://arxiv.org/abs/2610.10897)
 - [Development of a Physics-Informed Neural Framework, MEOWN, for Rapid Prediction of Muon Stopping Sites in Crystalline Materials, for understanding Quantum Magnet employing Muon Spectroscopy](https://arxiv.org/abs/2609.17063)
+- [SIS-NODE: A Physics-Informed Graph Neural ODE for Spatiotemporal Traffic Propagation](https://arxiv.org/abs/2612.17647)
+- [Physics-Based Machine Learning: Lecture Notes](https://arxiv.org/abs/2612.17513)
+- [A physics-informed neural network solver for isentropic Navier-Stokes flows](https://arxiv.org/abs/2612.17511)
 
 
 ## Library
