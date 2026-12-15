@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 14, 2026 at 12:23:47 PM UTC
+December 15, 2026 at 06:16:29 PM UTC
 
 
 ## Theorem
 
-## Papers (1260)
+## Papers (1266)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1294,6 +1294,12 @@ December 14, 2026 at 12:23:47 PM UTC
 - [SIS-NODE: A Physics-Informed Graph Neural ODE for Spatiotemporal Traffic Propagation](https://arxiv.org/abs/2612.17647)
 - [Physics-Based Machine Learning: Lecture Notes](https://arxiv.org/abs/2612.17513)
 - [A physics-informed neural network solver for isentropic Navier-Stokes flows](https://arxiv.org/abs/2612.17511)
+- [Merton's consumption-investment problem under Heston stochastic volatility: a physics-informed neural solution](https://arxiv.org/abs/2612.22749)
+- [PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing](https://arxiv.org/abs/2612.22668)
+- [Physics-Informed Machine Learning in Spintronics: From Modeling and Inverse Problems to Neuromorphic and Autonomous Systems](https://arxiv.org/abs/2612.21899)
+- [VP-PINNs: Variable-Projection Physics-Informed Neural Networks for Inverse Problems](https://arxiv.org/abs/2612.21223)
+- [Identifying the shear piezoelectric coefficient using physics-informed neural networks under exact boundary and initial constraints](https://arxiv.org/abs/2611.03485)
+- [Robust and accurate physics-informed neural networks](https://arxiv.org/abs/2612.19408)
 
 
 ## Library
