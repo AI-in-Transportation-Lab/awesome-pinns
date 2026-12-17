@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 16, 2026 at 10:58:14 AM UTC
+December 17, 2026 at 04:38:25 AM UTC
 
 
 ## Theorem
 
-## Papers (1267)
+## Papers (1268)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1301,6 +1301,7 @@ December 16, 2026 at 10:58:14 AM UTC
 - [Identifying the shear piezoelectric coefficient using physics-informed neural networks under exact boundary and initial constraints](https://arxiv.org/abs/2611.03485)
 - [Robust and accurate physics-informed neural networks](https://arxiv.org/abs/2612.19408)
 - [Payoff-Lifted Physics-Informed Deep Operator Networks for Option Pricing under Jump-Diffusion and Stochastic-Volatility Models](https://arxiv.org/abs/2612.23744)
+- [Physics-Informed Neural Operators as Surrogates for Optimal Control: Residual-Based Error Bounds and Adjoint-Corrected Gradients](https://arxiv.org/abs/2612.26388)
 
 
 ## Library
