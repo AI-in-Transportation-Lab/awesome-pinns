@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 21, 2026 at 03:55:37 AM UTC
+December 22, 2026 at 05:30:58 AM UTC
 
 
 ## Theorem
 
-## Papers (1270)
+## Papers (1276)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1304,6 +1304,12 @@ December 21, 2026 at 03:55:37 AM UTC
 - [Physics-Informed Neural Operators as Surrogates for Optimal Control: Residual-Based Error Bounds and Adjoint-Corrected Gradients](https://arxiv.org/abs/2612.26388)
 - [Adaptive Asymmetric Loss Balancing for Physics-Informed Neural Networks](https://arxiv.org/abs/2612.27867)
 - [Bayesian Physics-Informed Neural Networks in Fire Front Prediction](https://arxiv.org/abs/2612.30068)
+- [EQUIP: Towards a Diffusion Foundation Model for PDEs under Partial Observations](https://arxiv.org/abs/2612.33358)
+- [Machine learning prospects in black hole X-ray modelling](https://arxiv.org/abs/2612.32461)
+- [Learning the Brownian Motion in Machine Learning for Parametric Parabolic PDEs: A Backward Quadrature Approach](https://arxiv.org/abs/2611.13795)
+- [Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data](https://arxiv.org/abs/2612.31040)
+- [Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium](https://arxiv.org/abs/2612.30632)
+- [Hierarchical rank-revealing representation for physics-informed neural networks](https://arxiv.org/abs/2608.09483)
 
 
 ## Library
