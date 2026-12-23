@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 22, 2026 at 05:30:58 AM UTC
+December 23, 2026 at 04:45:42 AM UTC
 
 
 ## Theorem
 
-## Papers (1276)
+## Papers (1280)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1310,6 +1310,10 @@ December 22, 2026 at 05:30:58 AM UTC
 - [Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data](https://arxiv.org/abs/2612.31040)
 - [Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium](https://arxiv.org/abs/2612.30632)
 - [Hierarchical rank-revealing representation for physics-informed neural networks](https://arxiv.org/abs/2608.09483)
+- [Learning Hamiltonian dynamics on graphs with unobserved nodes](https://arxiv.org/abs/2612.36737)
+- [Domain-Decomposed Physics-Informed Neural Networks for Flows with Long-Range Dependencies](https://arxiv.org/abs/2604.05652)
+- [Quantum-Aware Fifth-Generation High-Dimensional Neural Network Potentials](https://arxiv.org/abs/2612.34559)
+- [Block-Sparse Gauss--Newton Optimization of Finite Basis Physics-Informed Neural Networks via Sparse Automatic Differentiation](https://arxiv.org/abs/2611.13231)
 
 
 ## Library
