@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 23, 2026 at 04:45:42 AM UTC
+December 24, 2026 at 04:51:14 AM UTC
 
 
 ## Theorem
 
-## Papers (1280)
+## Papers (1284)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1314,6 +1314,10 @@ December 23, 2026 at 04:45:42 AM UTC
 - [Domain-Decomposed Physics-Informed Neural Networks for Flows with Long-Range Dependencies](https://arxiv.org/abs/2604.05652)
 - [Quantum-Aware Fifth-Generation High-Dimensional Neural Network Potentials](https://arxiv.org/abs/2612.34559)
 - [Block-Sparse Gauss--Newton Optimization of Finite Basis Physics-Informed Neural Networks via Sparse Automatic Differentiation](https://arxiv.org/abs/2611.13231)
+- [Agentic Symbolic Search: Explicit, Analyzable Approximate Solutions of Nonlinear PDEs](https://arxiv.org/abs/2606.20467)
+- [MedGym: A Unified Benchmark for Dynamic Medical Treatment Reinforcement Learning](https://arxiv.org/abs/2606.01028)
+- [Error analysis of PINNs for HJB equations via forward-backward splitting](https://arxiv.org/abs/2612.37292)
+- [Right Feature, Right Place: Residual-Driven Construction of Cauchy-Adaptive Physics-Informed Neural Networks](https://arxiv.org/abs/2612.38473)
 
 
 ## Library
