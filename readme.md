@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 24, 2026 at 04:51:14 AM UTC
+December 25, 2026 at 04:36:52 AM UTC
 
 
 ## Theorem
 
-## Papers (1284)
+## Papers (1287)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1318,6 +1318,9 @@ December 24, 2026 at 04:51:14 AM UTC
 - [MedGym: A Unified Benchmark for Dynamic Medical Treatment Reinforcement Learning](https://arxiv.org/abs/2606.01028)
 - [Error analysis of PINNs for HJB equations via forward-backward splitting](https://arxiv.org/abs/2612.37292)
 - [Right Feature, Right Place: Residual-Driven Construction of Cauchy-Adaptive Physics-Informed Neural Networks](https://arxiv.org/abs/2612.38473)
+- [A hybrid IFENN solver for generalizable modeling of phase-field fracture initiation and propagation](https://arxiv.org/abs/2606.27177)
+- [Neural Network Prediction of Quantum Entanglement from Randomized Measurement Statistics](https://arxiv.org/abs/2612.40655)
+- [Spectral Bias Reduction in Local Gated Architectures](https://arxiv.org/abs/2611.10700)
 
 
 ## Library
