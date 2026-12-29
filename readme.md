@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 28, 2026 at 04:45:21 AM UTC
+December 29, 2026 at 05:53:53 AM UTC
 
 
 ## Theorem
 
-## Papers (1287)
+## Papers (1290)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1321,6 +1321,9 @@ December 28, 2026 at 04:45:21 AM UTC
 - [A hybrid IFENN solver for generalizable modeling of phase-field fracture initiation and propagation](https://arxiv.org/abs/2606.27177)
 - [Neural Network Prediction of Quantum Entanglement from Randomized Measurement Statistics](https://arxiv.org/abs/2612.40655)
 - [Spectral Bias Reduction in Local Gated Architectures](https://arxiv.org/abs/2611.10700)
+- [Parameterized Physics-Informed Learning with a Unified Set-Based Representation Across Physical Parameters and Dimensions](https://arxiv.org/abs/2612.43235)
+- [Singularity-frozen extreme learning machine using auxiliary mapping technique for solving Poisson equation with corner singularities](https://arxiv.org/abs/2612.41860)
+- [Black Hole Magnetospheres Resolved with Physics-Informed Neural Networks](https://arxiv.org/abs/2612.43218)
 
 
 ## Library
