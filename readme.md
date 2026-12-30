@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 29, 2026 at 05:53:53 AM UTC
+December 30, 2026 at 04:54:26 AM UTC
 
 
 ## Theorem
 
-## Papers (1290)
+## Papers (1292)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1324,6 +1324,8 @@ December 29, 2026 at 05:53:53 AM UTC
 - [Parameterized Physics-Informed Learning with a Unified Set-Based Representation Across Physical Parameters and Dimensions](https://arxiv.org/abs/2612.43235)
 - [Singularity-frozen extreme learning machine using auxiliary mapping technique for solving Poisson equation with corner singularities](https://arxiv.org/abs/2612.41860)
 - [Black Hole Magnetospheres Resolved with Physics-Informed Neural Networks](https://arxiv.org/abs/2612.43218)
+- [How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures](https://arxiv.org/abs/2612.47067)
+- [Sobol-leverage collocation sets for the quasi-Newton phase of physics-informed neural network training](https://arxiv.org/abs/2612.44597)
 
 
 ## Library
