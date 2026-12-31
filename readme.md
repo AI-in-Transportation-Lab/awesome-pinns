@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 30, 2026 at 04:54:26 AM UTC
+December 31, 2026 at 04:58:13 AM UTC
 
 
 ## Theorem
 
-## Papers (1292)
+## Papers (1296)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1326,6 +1326,10 @@ December 30, 2026 at 04:54:26 AM UTC
 - [Black Hole Magnetospheres Resolved with Physics-Informed Neural Networks](https://arxiv.org/abs/2612.43218)
 - [How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures](https://arxiv.org/abs/2612.47067)
 - [Sobol-leverage collocation sets for the quasi-Newton phase of physics-informed neural network training](https://arxiv.org/abs/2612.44597)
+- [PhysCache: Training-Free Physics-Aware KV Cache Compression for Spatiotemporal Forecasting](https://arxiv.org/abs/2612.48432)
+- [Covariate-Adjusted ROC Analysis Using Neural Networks for Biomarker Evaluation](https://arxiv.org/abs/2510.14494)
+- [Physics-informed Fourier Basis Neural Network for Fluid Mechanics](https://arxiv.org/abs/2508.02166)
+- [BLEND-PINN: Bi-network Learning of Equation-wise Residual Weights for Hyperbolic Conservation and Balance Laws](https://arxiv.org/abs/2612.47922)
 
 
 ## Library
