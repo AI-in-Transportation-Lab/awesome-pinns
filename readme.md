@@ -28,12 +28,12 @@ To ensure that the community stays up to date with the latest breakthroughs, our
 Whether you're a researcher modeling complex physical systems, a developer building physics-guided models, or an enthusiast in scientific machine learning, this collection serves as a centralized hub for everything related to PIML, PINNs, and the broader integration of domain knowledge into learning systems, enriched by original peer-reviewed contributions to the field.
 
 ## Last Updated
-December 31, 2026 at 04:58:13 AM UTC
+January 1, 2027 at 05:19:40 AM UTC
 
 
 ## Theorem
 
-## Papers (1296)
+## Papers (1299)
 - [OmniFluids: Unified Physics Pre-trained Modeling of Fluid Dynamics](https://arxiv.org/abs/2506.10862)
 - [Hamiltonian Learning via Inverse Physics-Informed Neural Networks](https://arxiv.org/abs/2506.10379)
 - [R-PINN: Recovery-type a-posteriori estimator enhanced adaptive PINN](https://arxiv.org/abs/2506.10243)
@@ -1330,6 +1330,9 @@ December 31, 2026 at 04:58:13 AM UTC
 - [Covariate-Adjusted ROC Analysis Using Neural Networks for Biomarker Evaluation](https://arxiv.org/abs/2510.14494)
 - [Physics-informed Fourier Basis Neural Network for Fluid Mechanics](https://arxiv.org/abs/2508.02166)
 - [BLEND-PINN: Bi-network Learning of Equation-wise Residual Weights for Hyperbolic Conservation and Balance Laws](https://arxiv.org/abs/2612.47922)
+- [AI-Based, Hybrid and Classical PDE Solvers for Porous-Media Flow in Petroleum Engineering: A Critical Systematic Review with Verified Case Studies](https://arxiv.org/abs/2612.51069)
+- [PINP: Physics-Informed Neural Predictor with latent estimation of fluid flows](https://arxiv.org/abs/2504.06070)
+- [HiQ-CEEN: High-order causality-enforced evolutional networks with quasi-Newton optimization for long-time integration of PDEs](https://arxiv.org/abs/2612.49831)
 
 
 ## Library
